@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-04",
-  "confirmed": 3,
-  "instruments": 667,
+  "as_of": "2026-12-07",
+  "confirmed": 4,
+  "instruments": 657,
   "intraday_available": 300,
   "intraday_errors": 0,
   "intraday_scanned": 300,
   "strategy_approved": false,
   "strategy_version": "2026.08.v23",
-  "total_signals": 52,
-  "trial": 28,
+  "total_signals": 67,
+  "trial": 25,
   "valuation_available": 1748,
   "valuation_errors": 0,
-  "valuation_matched": 611,
-  "watch": 21
+  "valuation_matched": 602,
+  "watch": 38
 }
