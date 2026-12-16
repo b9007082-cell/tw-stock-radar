@@ -1,12 +1,8 @@
 {
-  "first_trade_date": "2026-06-16",
-  "latest_trade_date": "2026-12-15",
+  "first_trade_date": "2026-06-17",
+  "latest_trade_date": "2026-12-16",
   "schema_version": 1,
   "snapshots": {
-    "2026-06-16.json.gz": {
-      "bytes": 68080,
-      "sha256": "e729c2f4e19a63a87470d7a579da8afe0c5f369c7ab206a719ba1a426c31224c"
-    },
     "2026-06-17.json.gz": {
       "bytes": 67691,
       "sha256": "27095154bfcefdb6968656113a70747e09ebd6bd07a79b904ca22133a2a8725c"
@@ -498,6 +494,10 @@
     "2026-12-15.json.gz": {
       "bytes": 66587,
       "sha256": "1351551796506c40d1a62e92eaf0718604a2996da5c1a718b422ee733e70201d"
+    },
+    "2026-12-16.json.gz": {
+      "bytes": 67305,
+      "sha256": "82c63a91cc8c9224272a6e26c9cfa73fcb7b0dba1836c83857071da006c6aaae"
     }
   },
   "trading_days": 124
