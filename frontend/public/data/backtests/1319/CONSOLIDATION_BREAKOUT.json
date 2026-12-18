@@ -1,5 +1,5 @@
 {
-  "expectancy": 0.010425274021752882,
+  "expectancy": 0.025887276807699332,
   "gate_passed": false,
   "gate_reasons": [
     "交易樣本 1/200"
@@ -10,7 +10,7 @@
   "strategy": "CONSOLIDATION_BREAKOUT",
   "strategy_version": "2026.08.v23",
   "symbol": "1319",
-  "total_return": 0.010425274021752973,
+  "total_return": 0.025887276807699422,
   "trades": 1,
   "win_rate": 1.0
 }
