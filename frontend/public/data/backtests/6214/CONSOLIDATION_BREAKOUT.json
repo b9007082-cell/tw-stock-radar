@@ -1,18 +1,18 @@
 {
-  "expectancy": -0.1209221199982283,
+  "expectancy": -0.057290260064451565,
   "gate_passed": false,
   "gate_reasons": [
-    "交易樣本 1/200",
-    "Profit Factor 0.00 < 1.20",
+    "交易樣本 2/200",
+    "Profit Factor 0.05 < 1.20",
     "扣除成本後期望值未大於 0"
   ],
   "max_drawdown": -0.12092211999822833,
-  "profit_factor": 0.0,
-  "sharpe_like": 0.0,
+  "profit_factor": 0.05244367092983549,
+  "sharpe_like": -0.9003392345292903,
   "strategy": "CONSOLIDATION_BREAKOUT",
   "strategy_version": "2026.08.v23",
   "symbol": "6214",
-  "total_return": -0.12092211999822833,
-  "trades": 1,
-  "win_rate": 0.0
+  "total_return": -0.11534735982928235,
+  "trades": 2,
+  "win_rate": 0.5
 }
