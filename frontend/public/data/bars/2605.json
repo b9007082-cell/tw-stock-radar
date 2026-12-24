@@ -1,0 +1,1127 @@
+[
+  {
+    "close": 30.95,
+    "high": 31.85,
+    "low": 30.95,
+    "open": 31.85,
+    "trade_date": "2026-06-25",
+    "turnover": 159869868.0,
+    "volume": 5122824
+  },
+  {
+    "close": 29.3,
+    "high": 31.15,
+    "low": 29.2,
+    "open": 30.8,
+    "trade_date": "2026-06-26",
+    "turnover": 342406795.0,
+    "volume": 11508866
+  },
+  {
+    "close": 29.9,
+    "high": 30.15,
+    "low": 29.3,
+    "open": 29.3,
+    "trade_date": "2026-06-29",
+    "turnover": 145686794.0,
+    "volume": 4888219
+  },
+  {
+    "close": 29.5,
+    "high": 29.6,
+    "low": 28.65,
+    "open": 28.65,
+    "trade_date": "2026-06-30",
+    "turnover": 197496282.0,
+    "volume": 6807176
+  },
+  {
+    "close": 28.9,
+    "high": 29.8,
+    "low": 28.85,
+    "open": 29.8,
+    "trade_date": "2026-07-01",
+    "turnover": 94632919.0,
+    "volume": 3257153
+  },
+  {
+    "close": 29.05,
+    "high": 29.25,
+    "low": 28.8,
+    "open": 29.1,
+    "trade_date": "2026-07-02",
+    "turnover": 87709185.0,
+    "volume": 3033017
+  },
+  {
+    "close": 30.8,
+    "high": 31.1,
+    "low": 29.4,
+    "open": 29.5,
+    "trade_date": "2026-07-03",
+    "turnover": 257638613.0,
+    "volume": 8430425
+  },
+  {
+    "close": 30.8,
+    "high": 31.7,
+    "low": 30.75,
+    "open": 31.2,
+    "trade_date": "2026-07-06",
+    "turnover": 119707013.0,
+    "volume": 3845538
+  },
+  {
+    "close": 29.85,
+    "high": 31.0,
+    "low": 29.6,
+    "open": 31.0,
+    "trade_date": "2026-07-07",
+    "turnover": 134909299.0,
+    "volume": 4483427
+  },
+  {
+    "close": 31.0,
+    "high": 31.0,
+    "low": 29.65,
+    "open": 30.1,
+    "trade_date": "2026-07-08",
+    "turnover": 161916944.0,
+    "volume": 5326949
+  },
+  {
+    "close": 30.45,
+    "high": 31.0,
+    "low": 30.2,
+    "open": 31.0,
+    "trade_date": "2026-07-09",
+    "turnover": 85803134.0,
+    "volume": 2810947
+  },
+  {
+    "close": 30.6,
+    "high": 30.85,
+    "low": 30.25,
+    "open": 30.55,
+    "trade_date": "2026-07-13",
+    "turnover": 84423502.0,
+    "volume": 2765146
+  },
+  {
+    "close": 30.15,
+    "high": 31.2,
+    "low": 29.8,
+    "open": 30.95,
+    "trade_date": "2026-07-14",
+    "turnover": 150351576.0,
+    "volume": 4962258
+  },
+  {
+    "close": 31.65,
+    "high": 31.75,
+    "low": 30.1,
+    "open": 30.3,
+    "trade_date": "2026-07-15",
+    "turnover": 216221493.0,
+    "volume": 6897461
+  },
+  {
+    "close": 31.25,
+    "high": 31.75,
+    "low": 31.0,
+    "open": 31.65,
+    "trade_date": "2026-07-16",
+    "turnover": 97854823.0,
+    "volume": 3120676
+  },
+  {
+    "close": 31.0,
+    "high": 31.6,
+    "low": 30.5,
+    "open": 31.0,
+    "trade_date": "2026-07-17",
+    "turnover": 171376036.0,
+    "volume": 5547824
+  },
+  {
+    "close": 30.65,
+    "high": 31.5,
+    "low": 30.0,
+    "open": 31.5,
+    "trade_date": "2026-07-20",
+    "turnover": 191347792.0,
+    "volume": 6243566
+  },
+  {
+    "close": 31.05,
+    "high": 31.55,
+    "low": 30.6,
+    "open": 30.6,
+    "trade_date": "2026-07-21",
+    "turnover": 102199378.0,
+    "volume": 3283039
+  },
+  {
+    "close": 31.45,
+    "high": 31.85,
+    "low": 30.9,
+    "open": 31.0,
+    "trade_date": "2026-07-22",
+    "turnover": 184553154.0,
+    "volume": 5893488
+  },
+  {
+    "close": 32.5,
+    "high": 33.3,
+    "low": 31.4,
+    "open": 32.0,
+    "trade_date": "2026-07-23",
+    "turnover": 600749884.0,
+    "volume": 18586553
+  },
+  {
+    "close": 32.3,
+    "high": 33.3,
+    "low": 32.15,
+    "open": 32.5,
+    "trade_date": "2026-07-24",
+    "turnover": 301885338.0,
+    "volume": 9232216
+  },
+  {
+    "close": 31.6,
+    "high": 32.5,
+    "low": 31.15,
+    "open": 32.3,
+    "trade_date": "2026-07-27",
+    "turnover": 151000476.0,
+    "volume": 4776233
+  },
+  {
+    "close": 31.1,
+    "high": 31.55,
+    "low": 30.65,
+    "open": 31.1,
+    "trade_date": "2026-07-28",
+    "turnover": 158904753.0,
+    "volume": 5105216
+  },
+  {
+    "close": 31.1,
+    "high": 31.75,
+    "low": 30.15,
+    "open": 31.5,
+    "trade_date": "2026-07-29",
+    "turnover": 205617229.0,
+    "volume": 6669665
+  },
+  {
+    "close": 29.95,
+    "high": 31.3,
+    "low": 29.65,
+    "open": 31.3,
+    "trade_date": "2026-07-30",
+    "turnover": 145146802.0,
+    "volume": 4786354
+  },
+  {
+    "close": 30.35,
+    "high": 31.5,
+    "low": 30.35,
+    "open": 30.35,
+    "trade_date": "2026-07-31",
+    "turnover": 111744380.0,
+    "volume": 3638386
+  },
+  {
+    "close": 31.2,
+    "high": 31.3,
+    "low": 30.3,
+    "open": 30.4,
+    "trade_date": "2026-08-03",
+    "turnover": 104710416.0,
+    "volume": 3377419
+  },
+  {
+    "close": 31.25,
+    "high": 31.65,
+    "low": 30.75,
+    "open": 31.2,
+    "trade_date": "2026-08-04",
+    "turnover": 81423508.0,
+    "volume": 2604958
+  },
+  {
+    "close": 32.0,
+    "high": 32.45,
+    "low": 31.3,
+    "open": 31.6,
+    "trade_date": "2026-08-05",
+    "turnover": 161960310.0,
+    "volume": 5060942
+  },
+  {
+    "close": 32.0,
+    "high": 32.35,
+    "low": 31.65,
+    "open": 32.3,
+    "trade_date": "2026-08-06",
+    "turnover": 96527412.0,
+    "volume": 3023531
+  },
+  {
+    "close": 32.55,
+    "high": 32.85,
+    "low": 31.8,
+    "open": 32.0,
+    "trade_date": "2026-08-07",
+    "turnover": 154606752.0,
+    "volume": 4781393
+  },
+  {
+    "close": 33.1,
+    "high": 33.6,
+    "low": 32.55,
+    "open": 32.75,
+    "trade_date": "2026-08-10",
+    "turnover": 219784523.0,
+    "volume": 6640392
+  },
+  {
+    "close": 32.75,
+    "high": 33.0,
+    "low": 32.5,
+    "open": 32.8,
+    "trade_date": "2026-08-11",
+    "turnover": 112430343.0,
+    "volume": 3435765
+  },
+  {
+    "close": 32.55,
+    "high": 33.1,
+    "low": 32.3,
+    "open": 32.8,
+    "trade_date": "2026-08-12",
+    "turnover": 121213939.0,
+    "volume": 3722074
+  },
+  {
+    "close": 32.3,
+    "high": 32.95,
+    "low": 31.35,
+    "open": 32.95,
+    "trade_date": "2026-08-13",
+    "turnover": 307001673.0,
+    "volume": 9620731
+  },
+  {
+    "close": 32.35,
+    "high": 33.9,
+    "low": 32.05,
+    "open": 32.2,
+    "trade_date": "2026-08-14",
+    "turnover": 319961854.0,
+    "volume": 9705412
+  },
+  {
+    "close": 32.9,
+    "high": 33.0,
+    "low": 32.15,
+    "open": 32.6,
+    "trade_date": "2026-08-17",
+    "turnover": 178855775.0,
+    "volume": 5455470
+  },
+  {
+    "close": 35.2,
+    "high": 35.7,
+    "low": 33.25,
+    "open": 33.3,
+    "trade_date": "2026-08-18",
+    "turnover": 831096516.0,
+    "volume": 24205597
+  },
+  {
+    "close": 36.75,
+    "high": 37.6,
+    "low": 35.0,
+    "open": 35.9,
+    "trade_date": "2026-08-19",
+    "turnover": 2591885205.0,
+    "volume": 70856199
+  },
+  {
+    "close": 36.4,
+    "high": 37.95,
+    "low": 35.85,
+    "open": 37.45,
+    "trade_date": "2026-08-20",
+    "turnover": 1073880325.0,
+    "volume": 29377214
+  },
+  {
+    "close": 37.8,
+    "high": 38.3,
+    "low": 36.25,
+    "open": 36.25,
+    "trade_date": "2026-08-21",
+    "turnover": 1412790906.0,
+    "volume": 37504751
+  },
+  {
+    "close": 36.6,
+    "high": 39.0,
+    "low": 36.25,
+    "open": 38.05,
+    "trade_date": "2026-08-24",
+    "turnover": 1120535881.0,
+    "volume": 29783116
+  },
+  {
+    "close": 36.7,
+    "high": 39.2,
+    "low": 36.6,
+    "open": 36.75,
+    "trade_date": "2026-08-25",
+    "turnover": 1783266918.0,
+    "volume": 47492873
+  },
+  {
+    "close": 34.85,
+    "high": 37.25,
+    "low": 34.3,
+    "open": 36.2,
+    "trade_date": "2026-08-26",
+    "turnover": 836016972.0,
+    "volume": 23658234
+  },
+  {
+    "close": 34.4,
+    "high": 35.15,
+    "low": 34.4,
+    "open": 34.7,
+    "trade_date": "2026-08-27",
+    "turnover": 337336820.0,
+    "volume": 9736210
+  },
+  {
+    "close": 35.05,
+    "high": 35.6,
+    "low": 34.45,
+    "open": 34.65,
+    "trade_date": "2026-08-28",
+    "turnover": 295442388.0,
+    "volume": 8462440
+  },
+  {
+    "close": 35.35,
+    "high": 35.65,
+    "low": 34.95,
+    "open": 35.3,
+    "trade_date": "2026-08-31",
+    "turnover": 313067959.0,
+    "volume": 8875293
+  },
+  {
+    "close": 34.75,
+    "high": 35.3,
+    "low": 34.65,
+    "open": 35.05,
+    "trade_date": "2026-09-01",
+    "turnover": 230954149.0,
+    "volume": 6608988
+  },
+  {
+    "close": 35.05,
+    "high": 35.45,
+    "low": 34.75,
+    "open": 35.1,
+    "trade_date": "2026-09-02",
+    "turnover": 267285433.0,
+    "volume": 7593610
+  },
+  {
+    "close": 35.5,
+    "high": 36.75,
+    "low": 35.5,
+    "open": 36.45,
+    "trade_date": "2026-09-03",
+    "turnover": 596073313.0,
+    "volume": 16528623
+  },
+  {
+    "close": 35.85,
+    "high": 36.6,
+    "low": 35.3,
+    "open": 36.0,
+    "trade_date": "2026-09-04",
+    "turnover": 326911269.0,
+    "volume": 9121757
+  },
+  {
+    "close": 36.35,
+    "high": 36.6,
+    "low": 35.8,
+    "open": 36.0,
+    "trade_date": "2026-09-07",
+    "turnover": 277643708.0,
+    "volume": 7665129
+  },
+  {
+    "close": 36.5,
+    "high": 37.15,
+    "low": 35.45,
+    "open": 36.0,
+    "trade_date": "2026-09-08",
+    "turnover": 343956526.0,
+    "volume": 9484244
+  },
+  {
+    "close": 36.95,
+    "high": 37.2,
+    "low": 35.85,
+    "open": 36.55,
+    "trade_date": "2026-09-09",
+    "turnover": 513092557.0,
+    "volume": 14005228
+  },
+  {
+    "close": 36.25,
+    "high": 38.65,
+    "low": 36.05,
+    "open": 37.0,
+    "trade_date": "2026-09-10",
+    "turnover": 922337738.0,
+    "volume": 24763869
+  },
+  {
+    "close": 36.5,
+    "high": 37.5,
+    "low": 35.9,
+    "open": 35.95,
+    "trade_date": "2026-09-11",
+    "turnover": 562710877.0,
+    "volume": 15254289
+  },
+  {
+    "close": 36.15,
+    "high": 37.1,
+    "low": 35.9,
+    "open": 36.5,
+    "trade_date": "2026-09-14",
+    "turnover": 253056795.0,
+    "volume": 6995523
+  },
+  {
+    "close": 35.05,
+    "high": 36.55,
+    "low": 34.85,
+    "open": 36.15,
+    "trade_date": "2026-09-15",
+    "turnover": 319167303.0,
+    "volume": 8993430
+  },
+  {
+    "close": 36.05,
+    "high": 36.8,
+    "low": 35.1,
+    "open": 35.1,
+    "trade_date": "2026-09-16",
+    "turnover": 464956894.0,
+    "volume": 12864086
+  },
+  {
+    "close": 37.15,
+    "high": 37.45,
+    "low": 35.65,
+    "open": 36.0,
+    "trade_date": "2026-09-17",
+    "turnover": 534360678.0,
+    "volume": 14491606
+  },
+  {
+    "close": 36.1,
+    "high": 37.6,
+    "low": 36.1,
+    "open": 37.15,
+    "trade_date": "2026-09-18",
+    "turnover": 347444114.0,
+    "volume": 9451516
+  },
+  {
+    "close": 37.3,
+    "high": 38.2,
+    "low": 36.1,
+    "open": 36.7,
+    "trade_date": "2026-09-21",
+    "turnover": 480429523.0,
+    "volume": 12860816
+  },
+  {
+    "close": 37.1,
+    "high": 37.75,
+    "low": 37.1,
+    "open": 37.6,
+    "trade_date": "2026-09-22",
+    "turnover": 192824624.0,
+    "volume": 5164616
+  },
+  {
+    "close": 37.05,
+    "high": 37.65,
+    "low": 36.7,
+    "open": 37.6,
+    "trade_date": "2026-09-23",
+    "turnover": 249393166.0,
+    "volume": 6734824
+  },
+  {
+    "close": 36.5,
+    "high": 37.2,
+    "low": 36.2,
+    "open": 37.15,
+    "trade_date": "2026-09-24",
+    "turnover": 228001751.0,
+    "volume": 6256782
+  },
+  {
+    "close": 35.4,
+    "high": 37.0,
+    "low": 35.25,
+    "open": 36.8,
+    "trade_date": "2026-09-29",
+    "turnover": 358396869.0,
+    "volume": 10030192
+  },
+  {
+    "close": 35.55,
+    "high": 35.8,
+    "low": 35.25,
+    "open": 35.55,
+    "trade_date": "2026-09-30",
+    "turnover": 356046357.0,
+    "volume": 10034189
+  },
+  {
+    "close": 35.4,
+    "high": 35.55,
+    "low": 35.15,
+    "open": 35.55,
+    "trade_date": "2026-10-01",
+    "turnover": 160377157.0,
+    "volume": 4547958
+  },
+  {
+    "close": 35.75,
+    "high": 35.95,
+    "low": 35.25,
+    "open": 35.45,
+    "trade_date": "2026-10-02",
+    "turnover": 283023769.0,
+    "volume": 7945053
+  },
+  {
+    "close": 35.15,
+    "high": 35.9,
+    "low": 35.05,
+    "open": 35.85,
+    "trade_date": "2026-10-05",
+    "turnover": 200011926.0,
+    "volume": 5673765
+  },
+  {
+    "close": 36.95,
+    "high": 37.3,
+    "low": 35.05,
+    "open": 35.15,
+    "trade_date": "2026-10-06",
+    "turnover": 690624353.0,
+    "volume": 18807859
+  },
+  {
+    "close": 36.6,
+    "high": 36.8,
+    "low": 36.1,
+    "open": 36.35,
+    "trade_date": "2026-10-07",
+    "turnover": 232544795.0,
+    "volume": 6385572
+  },
+  {
+    "close": 36.7,
+    "high": 36.9,
+    "low": 36.25,
+    "open": 36.6,
+    "trade_date": "2026-10-08",
+    "turnover": 196162160.0,
+    "volume": 5360639
+  },
+  {
+    "close": 37.3,
+    "high": 38.1,
+    "low": 36.85,
+    "open": 37.1,
+    "trade_date": "2026-10-12",
+    "turnover": 559670171.0,
+    "volume": 14864143
+  },
+  {
+    "close": 37.3,
+    "high": 38.15,
+    "low": 37.3,
+    "open": 37.7,
+    "trade_date": "2026-10-13",
+    "turnover": 367121635.0,
+    "volume": 9764030
+  },
+  {
+    "close": 37.05,
+    "high": 37.75,
+    "low": 37.0,
+    "open": 37.4,
+    "trade_date": "2026-10-14",
+    "turnover": 235223989.0,
+    "volume": 6316006
+  },
+  {
+    "close": 36.0,
+    "high": 37.2,
+    "low": 36.0,
+    "open": 36.95,
+    "trade_date": "2026-10-15",
+    "turnover": 205537556.0,
+    "volume": 5639156
+  },
+  {
+    "close": 36.15,
+    "high": 36.5,
+    "low": 35.65,
+    "open": 36.0,
+    "trade_date": "2026-10-16",
+    "turnover": 176126513.0,
+    "volume": 4876716
+  },
+  {
+    "close": 35.65,
+    "high": 36.5,
+    "low": 35.65,
+    "open": 35.9,
+    "trade_date": "2026-10-19",
+    "turnover": 118548398.0,
+    "volume": 3304797
+  },
+  {
+    "close": 35.45,
+    "high": 36.2,
+    "low": 35.3,
+    "open": 35.65,
+    "trade_date": "2026-10-20",
+    "turnover": 138727235.0,
+    "volume": 3894543
+  },
+  {
+    "close": 35.5,
+    "high": 35.9,
+    "low": 35.2,
+    "open": 35.8,
+    "trade_date": "2026-10-21",
+    "turnover": 140319595.0,
+    "volume": 3958182
+  },
+  {
+    "close": 35.3,
+    "high": 36.15,
+    "low": 35.3,
+    "open": 35.7,
+    "trade_date": "2026-10-22",
+    "turnover": 134319745.0,
+    "volume": 3765032
+  },
+  {
+    "close": 33.85,
+    "high": 35.7,
+    "low": 33.85,
+    "open": 35.6,
+    "trade_date": "2026-10-27",
+    "turnover": 276211655.0,
+    "volume": 8011891
+  },
+  {
+    "close": 35.2,
+    "high": 35.8,
+    "low": 34.4,
+    "open": 34.5,
+    "trade_date": "2026-10-28",
+    "turnover": 231963711.0,
+    "volume": 6599525
+  },
+  {
+    "close": 35.15,
+    "high": 35.65,
+    "low": 35.1,
+    "open": 35.25,
+    "trade_date": "2026-10-29",
+    "turnover": 63006663.0,
+    "volume": 1783869
+  },
+  {
+    "close": 34.95,
+    "high": 35.2,
+    "low": 34.45,
+    "open": 35.0,
+    "trade_date": "2026-10-30",
+    "turnover": 93809561.0,
+    "volume": 2690038
+  },
+  {
+    "close": 34.95,
+    "high": 35.3,
+    "low": 34.75,
+    "open": 35.1,
+    "trade_date": "2026-11-02",
+    "turnover": 57660524.0,
+    "volume": 1647111
+  },
+  {
+    "close": 33.6,
+    "high": 34.75,
+    "low": 33.5,
+    "open": 34.7,
+    "trade_date": "2026-11-03",
+    "turnover": 177431829.0,
+    "volume": 5219778
+  },
+  {
+    "close": 33.1,
+    "high": 33.95,
+    "low": 32.8,
+    "open": 33.6,
+    "trade_date": "2026-11-04",
+    "turnover": 91429700.0,
+    "volume": 2740072
+  },
+  {
+    "close": 32.65,
+    "high": 33.9,
+    "low": 32.5,
+    "open": 33.3,
+    "trade_date": "2026-11-05",
+    "turnover": 88307725.0,
+    "volume": 2663480
+  },
+  {
+    "close": 30.95,
+    "high": 31.45,
+    "low": 29.95,
+    "open": 30.2,
+    "trade_date": "2026-11-06",
+    "turnover": 163196054.0,
+    "volume": 5314818
+  },
+  {
+    "close": 31.65,
+    "high": 32.0,
+    "low": 31.05,
+    "open": 31.65,
+    "trade_date": "2026-11-09",
+    "turnover": 98756872.0,
+    "volume": 3122149
+  },
+  {
+    "close": 31.8,
+    "high": 32.3,
+    "low": 31.7,
+    "open": 32.05,
+    "trade_date": "2026-11-10",
+    "turnover": 95407117.0,
+    "volume": 2987944
+  },
+  {
+    "close": 32.7,
+    "high": 33.5,
+    "low": 32.4,
+    "open": 33.2,
+    "trade_date": "2026-11-11",
+    "turnover": 131113368.0,
+    "volume": 4000559
+  },
+  {
+    "close": 32.45,
+    "high": 32.9,
+    "low": 32.15,
+    "open": 32.7,
+    "trade_date": "2026-11-12",
+    "turnover": 76876024.0,
+    "volume": 2359841
+  },
+  {
+    "close": 33.95,
+    "high": 34.0,
+    "low": 32.65,
+    "open": 32.7,
+    "trade_date": "2026-11-13",
+    "turnover": 140185077.0,
+    "volume": 4192788
+  },
+  {
+    "close": 33.1,
+    "high": 34.25,
+    "low": 32.65,
+    "open": 33.9,
+    "trade_date": "2026-11-16",
+    "turnover": 145483032.0,
+    "volume": 4335824
+  },
+  {
+    "close": 32.25,
+    "high": 33.2,
+    "low": 32.05,
+    "open": 33.0,
+    "trade_date": "2026-11-17",
+    "turnover": 84712275.0,
+    "volume": 2592403
+  },
+  {
+    "close": 32.45,
+    "high": 32.8,
+    "low": 31.7,
+    "open": 32.3,
+    "trade_date": "2026-11-18",
+    "turnover": 73253460.0,
+    "volume": 2271340
+  },
+  {
+    "close": 30.75,
+    "high": 32.4,
+    "low": 30.35,
+    "open": 32.3,
+    "trade_date": "2026-11-19",
+    "turnover": 106573696.0,
+    "volume": 3430226
+  },
+  {
+    "close": 28.7,
+    "high": 30.45,
+    "low": 28.7,
+    "open": 30.45,
+    "trade_date": "2026-11-20",
+    "turnover": 144349536.0,
+    "volume": 4922383
+  },
+  {
+    "close": 29.25,
+    "high": 29.45,
+    "low": 28.0,
+    "open": 28.45,
+    "trade_date": "2026-11-23",
+    "turnover": 80224017.0,
+    "volume": 2756544
+  },
+  {
+    "close": 31.55,
+    "high": 32.0,
+    "low": 30.95,
+    "open": 31.25,
+    "trade_date": "2026-11-24",
+    "turnover": 100811316.0,
+    "volume": 3213409
+  },
+  {
+    "close": 30.3,
+    "high": 31.45,
+    "low": 29.6,
+    "open": 30.95,
+    "trade_date": "2026-11-25",
+    "turnover": 74533570.0,
+    "volume": 2434482
+  },
+  {
+    "close": 31.05,
+    "high": 31.7,
+    "low": 30.65,
+    "open": 30.7,
+    "trade_date": "2026-11-26",
+    "turnover": 66584292.0,
+    "volume": 2132786
+  },
+  {
+    "close": 30.5,
+    "high": 31.2,
+    "low": 30.5,
+    "open": 31.05,
+    "trade_date": "2026-11-27",
+    "turnover": 38000892.0,
+    "volume": 1233573
+  },
+  {
+    "close": 31.2,
+    "high": 31.2,
+    "low": 30.5,
+    "open": 30.75,
+    "trade_date": "2026-11-30",
+    "turnover": 48612895.0,
+    "volume": 1570502
+  },
+  {
+    "close": 31.75,
+    "high": 31.75,
+    "low": 30.85,
+    "open": 30.85,
+    "trade_date": "2026-12-01",
+    "turnover": 63906464.0,
+    "volume": 2037904
+  },
+  {
+    "close": 31.45,
+    "high": 32.1,
+    "low": 31.25,
+    "open": 32.0,
+    "trade_date": "2026-12-02",
+    "turnover": 71595146.0,
+    "volume": 2266343
+  },
+  {
+    "close": 31.75,
+    "high": 31.85,
+    "low": 31.5,
+    "open": 31.7,
+    "trade_date": "2026-12-03",
+    "turnover": 36599841.0,
+    "volume": 1153571
+  },
+  {
+    "close": 31.55,
+    "high": 32.15,
+    "low": 31.55,
+    "open": 31.95,
+    "trade_date": "2026-12-04",
+    "turnover": 54547616.0,
+    "volume": 1714099
+  },
+  {
+    "close": 30.5,
+    "high": 31.6,
+    "low": 30.5,
+    "open": 31.55,
+    "trade_date": "2026-12-07",
+    "turnover": 60693577.0,
+    "volume": 1964316
+  },
+  {
+    "close": 30.7,
+    "high": 31.4,
+    "low": 30.2,
+    "open": 30.5,
+    "trade_date": "2026-12-08",
+    "turnover": 51599591.0,
+    "volume": 1669469
+  },
+  {
+    "close": 31.0,
+    "high": 31.45,
+    "low": 30.65,
+    "open": 31.25,
+    "trade_date": "2026-12-09",
+    "turnover": 55383542.0,
+    "volume": 1789878
+  },
+  {
+    "close": 31.3,
+    "high": 31.45,
+    "low": 31.0,
+    "open": 31.0,
+    "trade_date": "2026-12-10",
+    "turnover": 57494542.0,
+    "volume": 1839071
+  },
+  {
+    "close": 30.6,
+    "high": 31.4,
+    "low": 30.1,
+    "open": 30.9,
+    "trade_date": "2026-12-11",
+    "turnover": 112497724.0,
+    "volume": 3675040
+  },
+  {
+    "close": 30.65,
+    "high": 31.4,
+    "low": 30.65,
+    "open": 30.75,
+    "trade_date": "2026-12-14",
+    "turnover": 47822136.0,
+    "volume": 1546330
+  },
+  {
+    "close": 29.1,
+    "high": 30.2,
+    "low": 28.95,
+    "open": 30.2,
+    "trade_date": "2026-12-15",
+    "turnover": 101249882.0,
+    "volume": 3456103
+  },
+  {
+    "close": 29.7,
+    "high": 29.7,
+    "low": 28.2,
+    "open": 29.1,
+    "trade_date": "2026-12-16",
+    "turnover": 71673437.0,
+    "volume": 2473071
+  },
+  {
+    "close": 30.25,
+    "high": 30.35,
+    "low": 29.6,
+    "open": 29.6,
+    "trade_date": "2026-12-17",
+    "turnover": 52084948.0,
+    "volume": 1735904
+  },
+  {
+    "close": 29.8,
+    "high": 30.95,
+    "low": 29.8,
+    "open": 30.4,
+    "trade_date": "2026-12-18",
+    "turnover": 141780201.0,
+    "volume": 4699313
+  },
+  {
+    "close": 32.35,
+    "high": 32.4,
+    "low": 29.9,
+    "open": 30.0,
+    "trade_date": "2026-12-21",
+    "turnover": 200181204.0,
+    "volume": 6315935
+  },
+  {
+    "close": 32.4,
+    "high": 32.65,
+    "low": 32.0,
+    "open": 32.0,
+    "trade_date": "2026-12-22",
+    "turnover": 89338236.0,
+    "volume": 2763585
+  },
+  {
+    "close": 31.95,
+    "high": 32.4,
+    "low": 31.7,
+    "open": 32.4,
+    "trade_date": "2026-12-23",
+    "turnover": 52337443.0,
+    "volume": 1641528
+  },
+  {
+    "close": 32.6,
+    "high": 32.6,
+    "low": 31.75,
+    "open": 31.95,
+    "trade_date": "2026-12-24",
+    "turnover": 66733060.0,
+    "volume": 2071220
+  }
+]
