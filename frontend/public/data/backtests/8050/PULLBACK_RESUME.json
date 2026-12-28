@@ -1,5 +1,5 @@
 {
-  "expectancy": 0.149554997686877,
+  "expectancy": 0.22155849754272575,
   "gate_passed": false,
   "gate_reasons": [
     "交易樣本 1/200"
@@ -10,7 +10,7 @@
   "strategy": "PULLBACK_RESUME",
   "strategy_version": "2026.08.v23",
   "symbol": "8050",
-  "total_return": 0.14955499768687708,
+  "total_return": 0.22155849754272583,
   "trades": 1,
   "win_rate": 1.0
 }

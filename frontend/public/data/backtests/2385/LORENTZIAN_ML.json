@@ -1,0 +1,16 @@
+{
+  "expectancy": 0.0013956653685104556,
+  "gate_passed": false,
+  "gate_reasons": [
+    "交易樣本 2/200"
+  ],
+  "max_drawdown": -0.008949549457165307,
+  "profit_factor": 1.311896230126544,
+  "sharpe_like": 0.13490926887729388,
+  "strategy": "LORENTZIAN_ML",
+  "strategy_version": "2026.08.v23",
+  "symbol": "2385",
+  "total_return": 0.002686255149052519,
+  "trades": 2,
+  "win_rate": 0.5
+}

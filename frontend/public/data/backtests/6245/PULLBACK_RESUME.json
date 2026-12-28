@@ -1,18 +1,18 @@
 {
-  "expectancy": -0.08293449680084344,
+  "expectancy": -0.05053183452805124,
   "gate_passed": false,
   "gate_reasons": [
     "交易樣本 2/200",
-    "Profit Factor 0.00 < 1.20",
+    "Profit Factor 0.20 < 1.20",
     "扣除成本後期望值未大於 0"
   ],
-  "max_drawdown": -0.16081277240153113,
-  "profit_factor": 0.0,
-  "sharpe_like": -1.9429955532333645,
+  "max_drawdown": -0.1256183293308928,
+  "profit_factor": 0.19547036173447702,
+  "sharpe_like": -0.6729816681513138,
   "strategy": "PULLBACK_RESUME",
   "strategy_version": "2026.08.v23",
   "symbol": "6245",
-  "total_return": -0.16081277240153113,
+  "total_return": -0.10414818445710927,
   "trades": 2,
-  "win_rate": 0.0
+  "win_rate": 0.5
 }
