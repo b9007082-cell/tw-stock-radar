@@ -1,5 +1,5 @@
 {
-  "expectancy": 0.07801501279269343,
+  "expectancy": 0.009640350770724691,
   "gate_passed": false,
   "gate_reasons": [
     "交易樣本 1/200"
@@ -10,7 +10,7 @@
   "strategy": "LORENTZIAN_ML",
   "strategy_version": "2026.08.v23",
   "symbol": "1229",
-  "total_return": 0.07801501279269352,
+  "total_return": 0.009640350770724782,
   "trades": 1,
   "win_rate": 1.0
 }
